@@ -1,0 +1,173 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+nav{
+    background: rgb(14, 13, 13);
+    color: white;
+    height: 12vh;
+    padding: 10px;
+}
+.b img{
+    width: 77px;
+    height: 60px;
+    margin-right: 10px;
+    border-radius: 50%;
+}
+.b{
+    display: flex;
+    align-items: center;
+       
+    
+    
+}
+.a{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.c a{
+    text-decoration: none;
+    color: white;
+   margin: 10px;   
+}
+.c a:hover{
+    color: yellow;
+}
+.hero{
+    background: linear-gradient(red,black);
+    color: white;
+    height: 88vh;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.hero img{
+    width: 300px;
+    height: 400px;
+    border-radius: 100%;
+}
+.heading{
+    color: yellow;
+    font-size: 50px;
+    text-align: center;
+}
+.pera{
+    color: aqua;
+    font-size: 30px;
+}
+.left a{
+    color: rgb(226, 89, 25);
+    background: #19c522;
+    text-decoration: none;
+    margin-left: 250px;
+    font-size: 50px;
+}
+.left a:hover{
+    color: white;
+    background: #080000;
+}
+.footer{
+    background: #000;
+    height: 30vh;
+    padding: 10px;
+
+}
+.pa{
+    text-align: center;
+    border-top: 1px solid rgb(248, 8, 48);
+    padding-top: 10px;
+
+}
+.about{
+    background: linear-gradient(red,black);
+    height: 88vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+.im img{
+    width: 300px;
+    height: 300px;
+    border-radius: 400px;
+}
+.ho{
+    color: white;
+
+}
+.ho h1{
+    font-size: 40px;
+    line-height: 1.8;
+}
+.ho p{
+    font-size: 20px;
+    line-height: 1.5;
+    text-transform: capitalize;
+}
+.Kfc{
+    background: #161111;
+    height: 100vh;
+    color: white;
+    text-align: center;
+    font-size: 20px;
+
+    
+}
+.x img{
+    width: 300px;
+    height: 300px;
+    border-radius: 10%;
+
+}
+.zz{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+
+
+}
+.Kfc h1{
+    padding-bottom: 20px;
+}
+.x{
+    border: solid yellow;
+    border-radius: 10px;
+}
+ .Contact{
+    background: #080202;
+    color: black;
+    height: 88vh;
+    text-align: center;
+    padding: 30px;
+
+ }
+  .Contact h1{
+    font-size:50px ;
+    margin-bottom: 20px;
+    color: antiquewhite;
+    
+  }
+   form{
+    width: 500px;
+    margin: auto;
+   }
+   input,textarea{
+    width: 500px;
+    padding: 20px;
+    margin: 10px;
+   }
+ .but{
+    margin-bottom: 10px;
+    padding: 10px;
+    cursor: pointer;
+    border: none;
+ }
+  .but:hover{
+   background-color: #19c522;
+  }
+ .textarea{
+    height: 200px;
+ }
